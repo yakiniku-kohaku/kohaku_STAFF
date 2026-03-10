@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>焼肉 KOHAKU スタッフ募集</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* Byington Bold 読み込み */
+
+@font-face {
+font-family: 'Byington';
+src: url('Byington-Bold.ttf') format('truetype');
+font-weight: bold;
+}
+
+/* 基本 */
+
+body{
+margin:0;
+font-family:'Noto Serif JP', serif;
+background:#2b2b2b;
+color:#ffab08;
+line-height:1.8;
+text-align:center;
+}
+
+/* KOHAKUタイトル */
+
+.logo{
+font-family:'Byington', serif;
+font-size:52px;
+letter-spacing:4px;
+margin:30px 0 10px;
+}
+
+/* トップ画像 */
+
+.hero{
+width:100%;
+height:380px;
+overflow:hidden;
+}
+
+.hero img{
+width:100%;
+height:100%;
+object-fit:cover;
+display:block;
+}
+
+/* セクション */
+
+.section{
+max-width:750px;
+margin:auto;
+padding:50px 20px;
+}
+
+.section img{
+width:100%;
+border-radius:12px;
+margin-top:20px;
+}
+
+/* カード */
+
+.card{
+background:#3a3a3a;
+padding:30px;
+border-radius:12px;
+margin-top:25px;
+font-size:17px;
+}
+
+/* ボタン */
+
+.button{
+display:inline-block;
+margin-top:20px;
+padding:16px 34px;
+font-size:18px;
+border-radius:10px;
+text-decoration:none;
+color:white;
+}
+
+/* Instagram */
+
+.instagram{
+background: linear-gradient(
+45deg,
+#f09433,
+#e6683c,
+#dc2743,
+#cc2366,
+#bc1888
+);
+}
+
+/* 電話 */
+
+.phone{
+background:#ffab08;
+color:#111;
+}
+
+iframe{
+border-radius:12px;
+margin-top:20px;
+}
+
+footer{
+margin-top:50px;
+padding:35px;
+color:#ffd36a;
+font-size:14px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="hero">
+<img src="https://i.imgur.com/whHkRdH.jpeg">
+</div>
+
+<div class="logo">焼肉 KOHAKU</div>
+
+<p>ホールスタッフ募集</p>
+<p>落ち着いた雰囲気のカウンター焼肉</p>
+
+<div class="section">
+
+<h2>店内</h2>
+
+<img src="https://i.imgur.com/GI1rmIH.jpeg">
+
+</div>
+
+<div class="section">
+
+<h2>仕事内容</h2>
+
+<div class="card">
+
+洗い物<br>
+ドリンク作成<br>
+オーダー<br>
+料理提供<br>
+会計<br>
+その他ホール業務
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>勤務条件</h2>
+
+<div class="card">
+
+時給<br>
+1200円<br>
+※22時以降 深夜手当あり
+
+<br><br>
+
+勤務時間<br>
+16:00〜24:00<br>
+3時間以上<br>
+週1〜OK<br>
+18時 / 19時出勤歓迎
+
+<br><br>
+
+応募歓迎<br>
+学生 / フリーター / ダブルワーカー<br>
+年齢不問 / 飲食未経験OK
+
+</div>
+
+<img src="https://i.imgur.com/0uOMddW.jpeg">
+
+</div>
+
+<div class="section">
+
+<h2>アクセス</h2>
+
+<iframe
+src="https://www.google.com/maps?q=焼肉KOHAKU&output=embed"
+width="100%"
+height="400"
+loading="lazy">
+</iframe>
+
+<p>
+地下鉄 高岳駅 徒歩5分<br>
+地下鉄 新栄町駅 徒歩8分
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>応募</h2>
+
+<a class="button instagram" href="https://www.instagram.com/yakiniku.kohaku_" target="_blank">
+Instagram DM
+</a>
+
+<br>
+
+<a class="button phone" href="tel:0529389383">
+電話する
+</a>
+
+</div>
+
+<footer>
+
+Yakiniku KOHAKU
+
+</footer>
+
+</body>
+</html>
